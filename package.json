@@ -45,7 +45,7 @@
     "verify-full": "bun wb verify --full"
   },
   "devDependencies": {
-    "@babel/core": "8.1.4",
+    "@babel/core": "8.1.5",
     "@babel/plugin-proposal-decorators": "8.0.2",
     "@rolldown/plugin-babel": "0.3.2",
     "@semantic-release/commit-analyzer": "13.0.1",
@@ -69,7 +69,7 @@
     "vitest": "5.1.2"
   },
   "overrides": {
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.2"
   },
   "engines": {
     "node": ">=24"
