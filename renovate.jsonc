@@ -1,15 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>WillBooster/willbooster-configs:renovate.jsonc"],
-  // 8.0.0: Version 8 removes the default export and private _parse API used by execa 8 and 9 in semantic-release, breaking release tooling; fixing the transitive consumers would require a patch or dependency changes. See https://github.com/moxystudio/node-cross-spawn/releases/tag/v8.0.0 and https://github.com/sindresorhus/execa/blob/v8.0.1/index.js.
-  "packageRules": [
-    {
-      "enabled": false,
-      "matchDepNames": ["cross-spawn"],
-      "matchJsonata": [
-        "$matchRegexOrGlob(newVersion, '/^v?(8[.]0[.]0)$/')",
-        "newValue != currentValue and $matchRegexOrGlob(newValue, '/^[~^=<>]*v?(8[.]0[.]0)$/')",
-      ],
-    },
-  ],
 }
